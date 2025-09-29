@@ -10,7 +10,9 @@ const Footer = () => {
         <div className="grid md:grid-cols-3 gap-8 mb-8">
           <div>
             <div className="flex items-center space-x-3 mb-4">
-              <img src={logo} alt="Fidel Viana Gestão Empresarial" className="h-10 w-auto" />
+              <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center p-2">
+                <img src={logo} alt="Fidel Viana Gestão Empresarial" className="h-full w-auto" />
+              </div>
               <span className="font-semibold text-lg">Fidel Viana</span>
             </div>
             <p className="text-accent-foreground/80 mb-4">
