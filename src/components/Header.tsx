@@ -25,7 +25,7 @@ const Header = () => {
   const scrollToSection = (href: string) => {
     const element = document.querySelector(href);
     if (element) {
-      const offset = 160;
+      const offset = 144;
       const elementPosition = element.getBoundingClientRect().top;
       const offsetPosition = elementPosition + window.pageYOffset - offset;
       window.scrollTo({
@@ -43,7 +43,7 @@ const Header = () => {
       }`}
     >
       <div className="container mx-auto px-4">
-        <div className="flex items-center justify-between h-40">
+        <div className="flex items-center justify-between h-36">
           <a 
             href="#inicio" 
             className="flex items-center space-x-3"

@@ -6,7 +6,7 @@ const Hero = () => {
   const scrollToContact = () => {
     const element = document.querySelector("#contato");
     if (element) {
-      const offset = 160;
+      const offset = 144;
       const elementPosition = element.getBoundingClientRect().top;
       const offsetPosition = elementPosition + window.pageYOffset - offset;
       window.scrollTo({
@@ -17,7 +17,7 @@ const Hero = () => {
   };
 
   return (
-    <section id="inicio" className="relative min-h-screen flex items-center pt-40">
+    <section id="inicio" className="relative min-h-screen flex items-center pt-36">
       <div className="absolute inset-0 -z-10">
         <img 
           src={heroBackground} 
