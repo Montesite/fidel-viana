@@ -24,7 +24,7 @@ const Hero = () => {
           alt="Ambiente de trabalho com análise de dados financeiros" 
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-primary/95 via-primary/85 to-primary/75" />
+        <div className="absolute inset-0 bg-gradient-to-r from-primary/40 via-primary/30 to-primary/25" />
       </div>
       
       <div className="container mx-auto px-4">
