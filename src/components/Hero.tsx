@@ -28,7 +28,9 @@ const Hero = () => {
       </div>
       
       <div className="container mx-auto px-4">
-        <div className="max-w-4xl mx-auto text-center">
+        <div className="max-w-4xl mx-auto text-center relative">
+          <div className="absolute inset-0 bg-black/40 backdrop-blur-sm rounded-2xl -m-8"></div>
+          <div className="relative z-10 p-8">
           <h1 className="text-4xl md:text-6xl font-bold text-primary-foreground mb-6 animate-fade-in">
             Fidel Viana - Gestão Empresarial
           </h1>
@@ -58,6 +60,7 @@ const Hero = () => {
                 Falar no WhatsApp
               </a>
             </Button>
+          </div>
           </div>
         </div>
       </div>
